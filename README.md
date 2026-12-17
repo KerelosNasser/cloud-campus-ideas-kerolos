@@ -1,10 +1,5 @@
+# Team Contributions
 
-## Target Users
-- Students reporting IT problems.
-- Faculty and staff who need technical support.
-- The campus IT team managing and prioritising requests.
-
-## Benefits
-- No request is lost: every problem becomes a tracked ticket.
-- Students can follow progress without visiting the IT office.
-- The IT team can prioritise urgent issues and see common problems.
+| Member | Contribution |
+| --- | --- |
+| Kerolos Naser | Created the repository, wrote the problem statement and proposed idea (Issue #1, PR #2), added the target users and benefits (Issue #3, PR #4), and wrote the team contributions (Issue #5). Completed individually as permitted when no partner was available; each Pull Request was self-reviewed before merging. |
